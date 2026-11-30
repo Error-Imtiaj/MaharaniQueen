@@ -93,7 +93,10 @@ export default function App() {
 
           <div className="queen-wrap">
             <div className="queen-halo" />
-            <img src="/maharani-queen.png" alt="A queen in a cream, beige, and brown gown performing a graceful dance" />
+           <img
+  src={`${import.meta.env.BASE_URL}maharani-queen.png`}
+  alt="A queen in a cream, beige, and brown gown performing a graceful dance"
+/>
             <div className="queen-shade" />
             <span className="magic-trail trail-one" />
             <span className="magic-trail trail-two" />
