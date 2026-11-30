@@ -1,0 +1,10 @@
+{
+  "description": "A stylish, interactive tribute for a beloved queen, featuring a dancing classical queen and animated cards that reveal heartfelt praise when clicked.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
